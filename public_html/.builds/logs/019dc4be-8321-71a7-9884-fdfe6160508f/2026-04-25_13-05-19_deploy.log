@@ -1,0 +1,72 @@
+npm error code ERESOLVE
+npm error ERESOLVE unable to resolve dependency tree
+npm error
+npm error While resolving: ecovent@1.0.0
+npm error Found: vite@8.0.10
+npm error node_modules/vite
+npm error   dev vite@"^8.0.10" from the root project
+npm error   peer vite@"*" from @vitejs/devtools@0.1.15
+npm error   node_modules/@vitejs/devtools
+npm error     peerOptional @vitejs/devtools@"^0.1.0" from vite@8.0.10
+npm error
+npm error Could not resolve dependency:
+npm error peer vite@"^4.0.0 || ^5.0.0" from @builder.io/vite-plugin-jsx-loc@0.1.1
+npm error node_modules/@builder.io/vite-plugin-jsx-loc
+npm error   dev @builder.io/vite-plugin-jsx-loc@"^0.1.1" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /home/u381164324/.npm/_logs/2026-04-25T13_05_20_626Z-eresolve-report.txt
+npm error A complete log of this run can be found in: /home/u381164324/.npm/_logs/2026-04-25T13_05_20_626Z-debug-0.log
+[31mERROR: Failed to install dependencies[0m
+[36mNOTICE: Attempting to install with legacy peer dependencies enabled[0m
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'chevrotain@12.0.0',
+npm warn EBADENGINE   required: { node: '>=22.0.0' },
+npm warn EBADENGINE   current: { node: 'v20.19.4', npm: '10.8.2' }
+npm warn EBADENGINE }
+npm warn deprecated hast@1.0.0: Renamed to rehype
+npm warn deprecated @esbuild-kit/esm-loader@2.6.5: Merged into tsx: https://tsx.is
+npm warn deprecated @esbuild-kit/core-utils@3.3.2: Merged into tsx: https://tsx.is
+
+> ecovent@1.0.0 postinstall
+> chmod +x node_modules/.bin/esbuild || true
+
+
+added 798 packages, and audited 799 packages in 43s
+
+190 packages are looking for funding
+  run `npm fund` for details
+
+10 moderate severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+> ecovent@1.0.0 build
+> vite build && tsx server/_core/index.ts --platform=node --bundle --outdir=dist
+
+vite v8.0.10 building client environment for production...
+[2Ktransforming...✓ 1 modules transformed.
+✗ Build failed in 39ms
+error during build:
+Build failed with 1 error:
+
+[31m[UNRESOLVED_ENTRY] Error:[0m Cannot resolve entry module index.html.
+
+    at aggregateBindingErrorsIntoJsError (file:///home/u381164324/domains/ecovent-sa.com/public_html/.builds/source/node_modules/rolldown/dist/shared/error-DL-e8-oE.mjs:48:18)
+    at unwrapBindingResult (file:///home/u381164324/domains/ecovent-sa.com/public_html/.builds/source/node_modules/rolldown/dist/shared/error-DL-e8-oE.mjs:18:128)
+    at #build (file:///home/u381164324/domains/ecovent-sa.com/public_html/.builds/source/node_modules/rolldown/dist/shared/rolldown-build-DSxL8qiP.mjs:3317:34)
+    at async buildEnvironment (file:///home/u381164324/domains/ecovent-sa.com/public_html/.builds/source/node_modules/vite/dist/node/chunks/node.js:33018:64)
+    at async Object.build (file:///home/u381164324/domains/ecovent-sa.com/public_html/.builds/source/node_modules/vite/dist/node/chunks/node.js:33440:19)
+    at async Object.buildApp (file:///home/u381164324/domains/ecovent-sa.com/public_html/.builds/source/node_modules/vite/dist/node/chunks/node.js:33437:153)
+    at async CAC.<anonymous> (file:///home/u381164324/domains/ecovent-sa.com/public_html/.builds/source/node_modules/vite/dist/node/cli.js:778:3) {
+  errors: [Getter/Setter]
+}
+[31mERROR: Failed to build the application[0m
